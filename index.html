@@ -28,8 +28,8 @@
     "offers": {
       "@type": "AggregateOffer",
       "priceCurrency": "COP",
-      "lowPrice": "149000",
-      "highPrice": "749000"
+      "lowPrice": "69900",
+      "highPrice": "399000"
     }
   }
   </script>
@@ -391,7 +391,7 @@
           <div class="plan">
             <h3 style="margin:0;">Básico</h3>
             <div style="font-size:13px;color:var(--muted);">Abogado independiente</div>
-            <div class="plan-price" data-month="149000">$149.000</div>
+            <div class="plan-price" data-month="69900">$69.900</div>
             <div style="font-size:12px;color:var(--muted);">COP / mes + IVA</div>
             <ul>
               <li>✓ Hasta 100 procesos vigilados</li>
@@ -406,7 +406,7 @@
             <span class="plan-badge">Más elegido</span>
             <h3 style="margin:0;">Profesional</h3>
             <div style="font-size:13px;color:var(--muted);">Bufete en crecimiento</div>
-            <div class="plan-price" data-month="349000">$349.000</div>
+            <div class="plan-price" data-month="189000">$189.000</div>
             <div style="font-size:12px;color:var(--muted);">COP / mes + IVA</div>
             <ul>
               <li>✓ Hasta 500 procesos vigilados</li>
@@ -420,10 +420,10 @@
           <div class="plan">
             <h3 style="margin:0;">Firma</h3>
             <div style="font-size:13px;color:var(--muted);">Alto volumen y equipos</div>
-            <div class="plan-price" data-month="749000">$749.000</div>
+            <div class="plan-price" data-month="399000">$399.000</div>
             <div style="font-size:12px;color:var(--muted);">COP / mes + IVA</div>
             <ul>
-              <li>✓ Hasta 2.000 procesos vigilados</li>
+              <li>✓ Procesos ILIMITADOS</li>
               <li>✓ Usuarios ilimitados</li>
               <li>✓ Todo lo del Profesional + Finanzas</li>
               <li>✓ Auditoría completa de logs</li>
@@ -460,12 +460,16 @@
           <table>
             <thead><tr><th>Característica</th><th>Básico</th><th>Profesional</th><th>Firma</th></tr></thead>
             <tbody>
-              <tr><td>Procesos vigilados</td><td>100</td><td>500</td><td>2.000</td></tr>
+              <tr><td>Procesos vigilados</td><td>100</td><td>500</td><td><strong>Ilimitados</strong></td></tr>
               <tr><td>Usuarios</td><td>3</td><td>10</td><td>Ilimitados</td></tr>
               <tr><td>Barridos CPNU</td><td>1× día</td><td>3× día (L–D)</td><td>3× día + prioridad</td></tr>
               <tr><td>Correspondencia (.xlsm) en Drive</td><td>✓</td><td>✓</td><td>✓</td></tr>
               <tr><td>Desprendibles Fuerzas Armadas</td><td>—</td><td>✓</td><td>✓</td></tr>
               <tr><td>Finanzas, Cartera y Auditoría</td><td>—</td><td>Cartera</td><td>Completo + Logs</td></tr>
+              <tr><td>Carga masiva radicados (Excel/CSV)</td><td>—</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Calculadora Prelación (Ley 1564)</td><td>—</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Detector casos inactivos (+30/+60 días)</td><td>—</td><td>✓</td><td>✓</td></tr>
+              <tr><td>Resumen semanal ejecutivo (lunes)</td><td>—</td><td>—</td><td>✓</td></tr>
               <tr><td>Soporte oficial</td><td>Correo</td><td>WhatsApp</td><td>Prioritario 1 a 1</td></tr>
             </tbody>
           </table>
@@ -635,9 +639,9 @@
       const u = Number(document.getElementById('rUsr').value);
       document.getElementById('vProc').textContent = p;
       document.getElementById('vUsr').textContent = u;
-      let plan = 'Firma', base = 749000;
-      if (p <= 100 && u <= 3) { plan = 'Básico'; base = 149000; }
-      else if (p <= 500 && u <= 10) { plan = 'Profesional'; base = 349000; }
+      let plan = 'Firma', base = 399000;
+      if (p <= 100 && u <= 3) { plan = 'Básico'; base = 69900; }
+      else if (p <= 500 && u <= 10) { plan = 'Profesional'; base = 189000; }
       const horas = Math.round(p * 3 * 22 / 60) + (u * 6);
       document.getElementById('cPlan').textContent = plan;
       document.getElementById('cHoras').textContent = horas + ' h';
