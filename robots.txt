@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yeiker2008.github.io/insolvencia-web/sitemap.xml
